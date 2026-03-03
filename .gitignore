@@ -1,0 +1,6 @@
+.cache/
+.vscode/
+build/
+dist/
+resources/assets/textures/block/*.png
+.DS_Store
